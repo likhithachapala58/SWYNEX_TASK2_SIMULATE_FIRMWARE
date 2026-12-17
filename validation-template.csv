@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid records processed,24 valid records processed,PASS,normal-test.png
+T02,Missing or empty input,0 records processed,0 records processed,PASS,empty-input-test.png
+T03,Constraint violation,Negative value rejected,Negative value rejected,PASS,constraint-test.png

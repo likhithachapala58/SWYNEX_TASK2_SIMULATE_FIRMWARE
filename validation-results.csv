@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid records,"24 valid, 0 rejected",PASS,simulated-output.csv
+T02,Empty input,0 records processed,0 processed,PASS,Empty input test
+T03,Negative value constraint,Reject negative reading,1 rejected,PASS,Synthetic constraint test
